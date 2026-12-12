@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
+  <title>Fruit Typing</title>
+  <link href="https://fonts.googleapis.com/css2?family=Lalezar&family=Tajawal:wght@500;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main id="app">
+    <canvas id="canvas" aria-label="منطقة اللعب"></canvas>
+
+    <header class="hud">
+      <div class="chip">⏱ <b id="time">60</b></div>
+      <div class="chip">⭐ <b id="score">0</b></div>
+      <button id="mute" class="chip" type="button" aria-label="تشغيل أو إيقاف الأصوات">🔊</button>
+    </header>
+
+    <section id="panel" class="panel hidden">
+      <p id="phrase" aria-live="polite"></p>
+      <input id="input" type="text" dir="rtl" lang="ar" aria-label="اكتب العبارة"
+             placeholder="اكتب العبارة" autocomplete="off" autocorrect="off"
+             autocapitalize="off" spellcheck="false" enterkeyhint="done">
+    </section>
+
+    <section id="start" class="screen">
+      <div class="card">
+        <div class="logo" aria-hidden="true">🍉🗡️🍊</div>
+        <h1 dir="ltr">Fruit Typing</h1>
+        <ul>
+          <li>اسحب بالماوس أو بإصبعك فوق الفاكهة لتقطيعها</li>
+          <li>اكتب العبارة الظاهرة كما هي لتحصل على 10 نقاط</li>
+          <li>أمامك 60 ثانية، والوقت لا يتوقف</li>
+        </ul>
+        <p class="best">🏆 أفضل نتيجة: <b class="bestValue">0</b></p>
+        <button id="startBtn" class="btn" type="button" dir="ltr">Start Game</button>
+      </div>
+    </section>
+
+    <section id="end" class="screen hidden">
+      <div class="card">
+        <h2>انتهى الوقت</h2>
+        <div id="final">0</div>
+        <p id="record" class="record hidden">🎉 رقم قياسي جديد</p>
+        <p>العبارات المكتملة: <b id="count">0</b></p>
+        <p class="best">🏆 أفضل نتيجة سابقة: <b id="prev">0</b></p>
+        <button id="againBtn" class="btn" type="button" dir="ltr">Play Again</button>
+      </div>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
